@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { @apply border-slate-200 dark:border-slate-800; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-slate-50 text-slate-900 antialiased dark:bg-ink dark:text-slate-100; }
+  ::selection { @apply bg-brand-400/30; }
+}
+@layer components {
+  .container-app { @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8; }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-xl bg-brand-500 px-5 py-3 font-semibold text-white shadow-lg shadow-brand-500/20 transition hover:-translate-y-0.5 hover:bg-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-400 focus:ring-offset-2 dark:text-ink dark:focus:ring-offset-ink; }
+  .btn-secondary { @apply inline-flex items-center justify-center gap-2 rounded-xl border bg-white px-5 py-3 font-semibold text-slate-700 transition hover:-translate-y-0.5 hover:border-slate-300 hover:bg-slate-50 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800; }
+  .card { @apply rounded-2xl border bg-white shadow-sm dark:bg-slate-900/70; }
+  .eyebrow { @apply text-sm font-bold uppercase tracking-[.18em] text-brand-600 dark:text-brand-400; }
+  .prose-lesson h2 { @apply mb-3 mt-8 text-2xl font-bold; }
+  .prose-lesson p { @apply mb-4 leading-7 text-slate-600 dark:text-slate-300; }
+  .prose-lesson ul { @apply mb-5 list-disc space-y-2 pl-6 text-slate-600 dark:text-slate-300; }
+  .ad-shell { @apply relative mx-auto min-h-[90px] w-full max-w-5xl overflow-hidden rounded-2xl border border-slate-200 bg-white px-3 pb-3 pt-7 text-center dark:border-slate-800 dark:bg-slate-900; min-width: 0; }
+  .ad-label { @apply absolute left-1/2 top-2 -translate-x-1/2 text-[9px] font-bold uppercase tracking-[.18em] text-slate-400; }
+  .ad-preview { @apply grid min-h-28 place-items-center border-dashed bg-slate-100/70 text-slate-400 dark:bg-slate-900/50; }
+  .ad-preview strong { @apply block text-sm text-slate-500 dark:text-slate-400; }
+  .ad-preview small { @apply mt-1 block text-xs; }
+}
