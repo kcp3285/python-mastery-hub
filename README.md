@@ -17,7 +17,7 @@ A free, responsive Python learning platform that runs entirely as a static React
 
 ## Run locally
 
-Requirements: Node.js 20 or newer and npm.
+Requirements: Node.js 24 or newer and npm.
 
 ```bash
 npm install
